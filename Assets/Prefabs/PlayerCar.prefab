@@ -36030,6 +36030,10 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 7241499940908882045}
+    - targetCorrespondingSourceObject: {fileID: 1039041537112898, guid: 20d6170d440e52b438267a860798bb0a,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4509312578541221662}
     - targetCorrespondingSourceObject: {fileID: 1497434706878574, guid: 20d6170d440e52b438267a860798bb0a,
         type: 3}
       insertIndex: -1
@@ -37329,6 +37333,16 @@ NavMeshObstacle:
   m_CarveOnlyStationary: 1
   m_Center: {x: 0, y: 1, z: 0}
   m_TimeToStationary: 0.5
+--- !u!165 &4509312578541221662
+AudioHighPassFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2149655372869172895}
+  m_Enabled: 1
+  m_CutoffFrequency: 150
+  m_HighpassResonanceQ: 1
 --- !u!1 &2149745963345890741 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1059641351358568, guid: 20d6170d440e52b438267a860798bb0a,

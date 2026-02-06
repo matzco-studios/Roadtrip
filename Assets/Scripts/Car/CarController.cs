@@ -75,7 +75,7 @@ namespace Car
                     {
                         engineStartSound.Play();
                         engineSound.PlayDelayed(1f);
-                        engineSound.volume = 1f;
+                        engineSound.volume = 0.75f;
                         IsRunning = true;
                     }
                 }
